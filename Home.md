@@ -20,3 +20,13 @@ Welcome to the edu-awtp-server wiki!
 
 * [Table of VCard Ontology to FOAF, PIM, and other mappings](http://www.ibiblio.org/hhalpin/homepage/notes/vcardtable.html)
 * [foaf 2 vCard](http://jibbering.com/2002/9/foaf-vcard.html) (Service, untested)
+
+# Other resources
+
+* [OpenLink Virtuoso Universal Server Documentation - 19.1.5. DAV and RDF Metadata](http://docs.openlinksw.com/virtuoso/davrdfmetadata/)
+* http://stackoverflow.com/a/21093154/948404
+* https://www.drupal.org/project/arc2_store
+* http://www.cambridgesemantics.com/semantic-university/rdfs-introduction#rdfs-examples
+* https://jena.apache.org/tutorials/sparql_optionals.html
+* https://www.w3.org/2004/Talks/17Dec-sparql/
+* http://www.wikipathways.org/index.php/Help:WikiPathways_Sparql_queries
