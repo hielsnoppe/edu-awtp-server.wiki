@@ -12,7 +12,7 @@ Welcome to the edu-awtp-server wiki!
 ## Calendaring
 
 * https://developer.gnome.org/ontology/stable/scal-ontology.html
-* https://www.w3.org/TR/rdfcal/#L1877
+* [RDF Calendar - an application of the Resource Description Framework to iCalendar Data](https://www.w3.org/TR/rdfcal/)
 * [hCalendar 1.0](http://microformats.org/wiki/hcalendar) and [h-event](http://microformats.org/wiki/h-event)
 
 ## Mappings
