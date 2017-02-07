@@ -6,6 +6,7 @@ Welcome to the edu-awtp-server wiki!
 
 ## Contacts
 
+* [vCard Ontology - for describing People and Organizations](https://www.w3.org/TR/vcard-rdf/)
 * [FOAF](http://xmlns.com/foaf/spec/)
 * [hCard 1.0](http://microformats.org/wiki/hcard) and [h-card](http://microformats.org/wiki/h-card)
 
