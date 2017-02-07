@@ -4,7 +4,18 @@ Welcome to the edu-awtp-server wiki!
 
 * https://developer.gnome.org/ontology/unstable/
 
+## Contacts
+
+* [FOAF](http://xmlns.com/foaf/spec/)
+* [hCard 1.0](http://microformats.org/wiki/hcard) and [h-card](http://microformats.org/wiki/h-card)
+
 ## Calendaring
 
 * https://developer.gnome.org/ontology/stable/scal-ontology.html
 * https://www.w3.org/TR/rdfcal/#L1877
+* [hCalendar 1.0](http://microformats.org/wiki/hcalendar) and [h-event](http://microformats.org/wiki/h-event)
+
+## Mappings
+
+* [Table of VCard Ontology to FOAF, PIM, and other mappings](http://www.ibiblio.org/hhalpin/homepage/notes/vcardtable.html)
+* [foaf 2 vCard](http://jibbering.com/2002/9/foaf-vcard.html) (Service, untested)
