@@ -23,6 +23,8 @@ Welcome to the edu-awtp-server wiki!
 
 # Other resources
 
+## Uncategorized
+
 * [OpenLink Virtuoso Universal Server Documentation - 19.1.5. DAV and RDF Metadata](http://docs.openlinksw.com/virtuoso/davrdfmetadata/)
 * http://stackoverflow.com/a/21093154/948404
 * https://www.drupal.org/project/arc2_store
@@ -30,3 +32,8 @@ Welcome to the edu-awtp-server wiki!
 * https://jena.apache.org/tutorials/sparql_optionals.html
 * https://www.w3.org/2004/Talks/17Dec-sparql/
 * http://www.wikipathways.org/index.php/Help:WikiPathways_Sparql_queries
+
+## Interesting, but not applicable
+
+* [From Excel file to RDF with links to DBpedia and Europeana](https://www.youtube.com/watch?v=XdpzmGxA33U)
+* [A complete example of how to link data - PART1](https://www.youtube.com/watch?v=5Cu7J91eeLQ)
